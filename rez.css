@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow-x: hidden; /* 🔥 убирает белую полосу */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+/* контейнер */
+.conteiner {
+    background: url('/imeges/time.png') no-repeat center center fixed;
+    background-size: cover;
+    width: 100%;
+    min-height: 100vh; /* лучше чем 1024px */
+}
+
+/* header */
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px; /* уменьшил */
+    padding: 40px 20px;
+}
+
+.header p {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+/* полоса */
+.polosa {
+    display: flex;
+    justify-content: center;
+}
+
+/* главный текст */
+.glavtexst h3 {
+    font-size: 96px;
+    font-weight: 800;
+    text-align: center;
+    margin-top: 180px;
+}
+
+.glavtexst p {
+    font-size: 20px;
+    font-weight: 300;
+    text-align: center;
+}
+
+/* кнопка */
+.btn {
+    background: #00B43D;
+    width: 191px;
+    height: 60px;
+    border-radius: 10px;
+    color: #ffffff;
+    border: 1px solid white;
+    box-shadow: 3px 7px 7px rgba(255,255,255,0.3);
+
+    display: block;
+    margin: 60px auto 0 auto; /* 🔥 центр вместо right */
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    transition: all 0.5s ease;
+}
+
+/* нижняя панель */
+.arton {
+    background-color: #272727;
+    height: 90px;
+    width: 100%;
+    position: relative;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 470px;
+}
+
+.arton p {
+    font-size: 30px;
+    font-weight: 600;
+}
+.bodys{
+    background: url('/imeges/ew.png') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+.web{
+    font-weight: 500;
+    font-size: 40px;
+    text-align: center;
+    padding-top: 80px;
+}
